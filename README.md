@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 <a href="https://github.com/pionxzh">
-  <img src="https://github-readme-stats-pionxzh.vercel.app/api?username=pionxzh&show_icons=true" align="right" alt="Pionxzh's GitHub stats" />
+  <img src="https://raw.githubusercontent.com/pionxzh/pionxzh/output/stats.svg" align="right" alt="Pionxzh's GitHub stats" />
 </a>
 
 #### 🛠️ I’m currently working on
